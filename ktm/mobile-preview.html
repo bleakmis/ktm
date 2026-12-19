@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Мобільне прев’ю — KTM 50 SX</title>
+    <style>
+      * { box-sizing: border-box; }
+      body { display: grid; min-height: 100vh; place-items: center; margin: 0; padding: 28px 16px; background: #e8e7e2; color: #242424; font-family: Arial, sans-serif; }
+      .preview { display: grid; justify-items: center; gap: 12px; }
+      .label { font-size: 10px; font-weight: 700; letter-spacing: .16em; }
+      .phone { width: 406px; padding: 8px; overflow: hidden; border: 1px solid #252525; border-radius: 35px; background: #111214; box-shadow: 0 22px 65px rgb(0 0 0 / 20%); }
+      .screen { position: relative; width: 390px; height: 844px; overflow: hidden; border-radius: 27px; background: #111214; }
+      iframe { display: block; width: 390px; height: 844px; border: 0; }
+      @media (max-width: 440px) {
+        body { place-items: start center; padding: 15px 0; }
+        .phone { transform: scale(.88); transform-origin: top center; margin-bottom: -101px; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="preview">
+      <div class="label">МОБІЛЬНИЙ ПЕРЕГЛЯД · 390 × 844</div>
+      <div class="phone">
+        <div class="screen">
+          <iframe title="Мобільна версія сайту KTM 50 SX" src="index.html"></iframe>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
